@@ -16,7 +16,7 @@ An end-to-end Machine Learning Capstone Project on the **Kaggle Credit Risk Data
 | Student Name | ID |
 | :--- | :---: |
 | **Akram Ashraf Elgbaly** (أكرم أشرف الجبالي) | **2024015506** |
-| **Abram Yasser Shawky** (أبرام ياسر شوقي) | **2024030415** |
+| **Ebram Yasser Shawky** (إبرام ياسر شوقي) | **2024030415** |
 
 ---
 
